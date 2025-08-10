@@ -15,3 +15,6 @@ frontend/.env
 frontend/.env.*
 frontend/build/
 frontend/.parcel-cache/
+
+# macOS
+.DS_Store
